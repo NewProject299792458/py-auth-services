@@ -1,0 +1,6 @@
+fastapi
+uvicorn
+python-jose[cryptography]
+pydantic
+passlib[bcrypt]
+pytest
